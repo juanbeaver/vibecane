@@ -27,6 +27,19 @@ Traditional white canes only report what they physically touch. VibeCane extends
 
 Firmware sources, full bill of materials, wiring diagrams, and build photos are being cleaned up and will be added here.
 
+## Repository layout
+
+> Skeleton structure — files marked PLACEHOLDER/TODO are stubs awaiting the real content.
+
+```
+firmware/src, firmware/include   RP2040 firmware stubs (sensing, haptics)
+hardware/                        wiring / pinout docs (placeholder)
+cad/                             handle, mounts, bracelet enclosure (placeholder)
+docs/                            design + test notes (placeholder)
+photos/                          build photos (empty)
+BOM.md                           bill of materials template
+```
+
 ## Author
 
 Juan Beaver — [jube.dev](https://jube.dev)
